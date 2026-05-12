@@ -74,7 +74,7 @@ const PRODUCTS: Product[] = [
     name: "Essential Multivitamins", 
     category: "Wellness", 
     price: "₹450", 
-    image: "https://images.unsplash.com/photo-1550572017-ed20015949d8?q=80&w=800&h=1000&auto=format&fit=crop",
+    image: "input_file_1.png",
     tag: "Best Seller" 
   },
   { 
@@ -89,7 +89,7 @@ const PRODUCTS: Product[] = [
     name: "First Aid Kit Pro", 
     category: "Equipment", 
     price: "₹1,200", 
-    image: "https://images.unsplash.com/photo-1603398938378-e54eab446f95?q=80&w=800&h=1000&auto=format&fit=crop",
+    image: "input_file_2.png",
     tag: "Essential" 
   },
   { 
@@ -97,7 +97,7 @@ const PRODUCTS: Product[] = [
     name: "Blood Pressure Monitor", 
     category: "Diagnostics", 
     price: "₹2,500", 
-    image: "https://images.unsplash.com/photo-1615461066841-6116ecaaba7f?q=80&w=800&h=1000&auto=format&fit=crop" 
+    image: "input_file_0.png" 
   }
 ];
 
